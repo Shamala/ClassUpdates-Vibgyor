@@ -53,19 +53,6 @@ window.VIBGYOR_STATIC_DATA = {
       "homework_count": 1,
       "completed_homework_count": 0,
       "has_pending_homework": true
-    },
-    {
-      "date": "2026-11-20",
-      "display_date": "20/11/2026",
-      "grade": "Grade - 1F",
-      "words_of_the_day": [
-        "stone",
-        "bright"
-      ],
-      "words_raw": "stone,bright",
-      "homework_count": 0,
-      "completed_homework_count": 0,
-      "has_pending_homework": false
     }
   ],
   "daily": {
@@ -607,196 +594,6 @@ window.VIBGYOR_STATIC_DATA = {
           "id": 29,
           "update_id": 3,
           "date": "2026-11-23",
-          "period_number": 10,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        }
-      ]
-    },
-    "2026-11-20": {
-      "id": 4,
-      "student_id": "CLASS",
-      "date": "2026-11-20",
-      "display_date": "20/11/2026",
-      "grade": "Grade - 1F",
-      "words_of_the_day": [
-        "stone",
-        "bright"
-      ],
-      "words_raw": "stone,bright",
-      "teacher_note": "Sample teacher note for the demo dashboard.",
-      "source_pdf": "sample.pdf",
-      "total_periods": 10,
-      "homework_count": 0,
-      "completed_homework_count": 0,
-      "all_homework_completed": false,
-      "periods": [
-        {
-          "id": 30,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 1,
-          "subject": "English Literature",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 31,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 2,
-          "subject": "Language Arts",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "Sample class work",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "Sample skill",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 32,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 3,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 33,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 4,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 34,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 5,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 35,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 6,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 36,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 7,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 37,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 8,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 38,
-          "update_id": 4,
-          "date": "2026-11-20",
-          "period_number": 9,
-          "subject": "VIVA Practice",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 39,
-          "update_id": 4,
-          "date": "2026-11-20",
           "period_number": 10,
           "subject": "VIVA Practice",
           "topic": "Sample topic",
@@ -1425,15 +1222,6 @@ window.VIBGYOR_STATIC_DATA = {
   },
   "circulars": [
     {
-      "id": 3,
-      "title": "Sample circular",
-      "category": "Academic",
-      "publish_date": "2026-11-13",
-      "file_url": "",
-      "summary": "Sample circular summary for the demo dashboard.",
-      "is_read": false
-    },
-    {
       "id": 2,
       "title": "Sample circular",
       "category": "Academic",
@@ -1452,7 +1240,7 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     },
     {
-      "id": 4,
+      "id": 3,
       "title": "Sample circular",
       "category": "Academic",
       "publish_date": "2026-10-01",
@@ -1461,5 +1249,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-11-28T17:39:51+00:00"
+  "synced_at": "2026-11-29T17:58:19+00:00"
 };
