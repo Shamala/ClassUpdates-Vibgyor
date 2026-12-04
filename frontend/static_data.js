@@ -16,21 +16,21 @@ window.VIBGYOR_STATIC_DATA = {
   },
   "dates": [
     {
-      "date": "2026-12-01",
-      "display_date": "01/12/2026",
+      "date": "2026-12-04",
+      "display_date": "04/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "apple",
         "river"
       ],
       "words_raw": "apple,river",
-      "homework_count": 0,
+      "homework_count": 3,
       "completed_homework_count": 0,
-      "has_pending_homework": false
+      "has_pending_homework": true
     },
     {
-      "date": "2026-11-30",
-      "display_date": "30/11/2026",
+      "date": "2026-12-01",
+      "display_date": "01/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "river",
@@ -40,14 +40,27 @@ window.VIBGYOR_STATIC_DATA = {
       "homework_count": 0,
       "completed_homework_count": 0,
       "has_pending_homework": false
+    },
+    {
+      "date": "2026-11-30",
+      "display_date": "30/11/2026",
+      "grade": "Grade - 1F",
+      "words_of_the_day": [
+        "cloud",
+        "stone"
+      ],
+      "words_raw": "cloud,stone",
+      "homework_count": 0,
+      "completed_homework_count": 0,
+      "has_pending_homework": false
     }
   ],
   "daily": {
-    "2026-12-01": {
+    "2026-12-04": {
       "id": 1,
       "student_id": "CLASS",
-      "date": "2026-12-01",
-      "display_date": "01/12/2026",
+      "date": "2026-12-04",
+      "display_date": "04/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "apple",
@@ -57,13 +70,203 @@ window.VIBGYOR_STATIC_DATA = {
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 10,
-      "homework_count": 0,
+      "homework_count": 3,
       "completed_homework_count": 0,
       "all_homework_completed": false,
       "periods": [
         {
           "id": 1,
           "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 1,
+          "subject": "Kannada",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 2,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 2,
+          "subject": "Computers",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 3,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 3,
+          "subject": "English Literature",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 4,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 4,
+          "subject": "Enrichment program",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 5,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 5,
+          "subject": "Hindi",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "Sample skill",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 6,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 6,
+          "subject": "Mathematics",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "9/12/2026",
+          "submission_date_iso": "2026-12-09",
+          "skill_assessed": "Sample skill",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 7,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 7,
+          "subject": "Social Science",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "7/12/2026",
+          "submission_date_iso": "2026-12-07",
+          "skill_assessed": "NIL",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 8,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 8,
+          "subject": "Social Science",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "7/12/2026",
+          "submission_date_iso": "2026-12-07",
+          "skill_assessed": "NIL",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 9,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 9,
+          "subject": "Language Arts",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 10,
+          "update_id": 1,
+          "date": "2026-12-04",
+          "period_number": 10,
+          "subject": "English Literature",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        }
+      ]
+    },
+    "2026-12-01": {
+      "id": 2,
+      "student_id": "CLASS",
+      "date": "2026-12-01",
+      "display_date": "01/12/2026",
+      "grade": "Grade - 1F",
+      "words_of_the_day": [
+        "river",
+        "cloud"
+      ],
+      "words_raw": "river,cloud",
+      "teacher_note": "Sample teacher note for the demo dashboard.",
+      "source_pdf": "sample.pdf",
+      "total_periods": 10,
+      "homework_count": 0,
+      "completed_homework_count": 0,
+      "all_homework_completed": false,
+      "periods": [
+        {
+          "id": 11,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 1,
           "subject": "VIVA Practice",
@@ -79,8 +282,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 2,
-          "update_id": 1,
+          "id": 12,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 2,
           "subject": "VIVA Practice",
@@ -96,8 +299,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 3,
-          "update_id": 1,
+          "id": 13,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 3,
           "subject": "VIVA Practice",
@@ -113,8 +316,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 4,
-          "update_id": 1,
+          "id": 14,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 4,
           "subject": "VIVA Practice",
@@ -130,8 +333,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 5,
-          "update_id": 1,
+          "id": 15,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 5,
           "subject": "VIVA Practice",
@@ -147,8 +350,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 6,
-          "update_id": 1,
+          "id": 16,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 6,
           "subject": "VIVA Practice",
@@ -164,8 +367,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 7,
-          "update_id": 1,
+          "id": 17,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 7,
           "subject": "VIVA Practice",
@@ -181,8 +384,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 8,
-          "update_id": 1,
+          "id": 18,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 8,
           "subject": "VIVA Practice",
@@ -198,8 +401,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 9,
-          "update_id": 1,
+          "id": 19,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 9,
           "subject": "VIVA Practice",
@@ -215,8 +418,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 10,
-          "update_id": 1,
+          "id": 20,
+          "update_id": 2,
           "date": "2026-12-01",
           "period_number": 10,
           "subject": "VIVA Practice",
@@ -234,16 +437,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-11-30": {
-      "id": 2,
+      "id": 3,
       "student_id": "CLASS",
       "date": "2026-11-30",
       "display_date": "30/11/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "river",
-        "cloud"
+        "cloud",
+        "stone"
       ],
-      "words_raw": "river,cloud",
+      "words_raw": "cloud,stone",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 10,
@@ -252,8 +455,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 11,
-          "update_id": 2,
+          "id": 21,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 1,
           "subject": "VIVA Practice",
@@ -269,8 +472,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 12,
-          "update_id": 2,
+          "id": 22,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 2,
           "subject": "VIVA Practice",
@@ -286,8 +489,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 13,
-          "update_id": 2,
+          "id": 23,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 3,
           "subject": "VIVA Practice",
@@ -303,8 +506,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 14,
-          "update_id": 2,
+          "id": 24,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 4,
           "subject": "VIVA Practice",
@@ -320,8 +523,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 15,
-          "update_id": 2,
+          "id": 25,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 5,
           "subject": "VIVA Practice",
@@ -337,8 +540,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 16,
-          "update_id": 2,
+          "id": 26,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 6,
           "subject": "VIVA Practice",
@@ -354,8 +557,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 17,
-          "update_id": 2,
+          "id": 27,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 7,
           "subject": "VIVA Practice",
@@ -371,8 +574,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 18,
-          "update_id": 2,
+          "id": 28,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 8,
           "subject": "VIVA Practice",
@@ -388,8 +591,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 19,
-          "update_id": 2,
+          "id": 29,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 9,
           "subject": "VIVA Practice",
@@ -405,8 +608,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 20,
-          "update_id": 2,
+          "id": 30,
+          "update_id": 3,
           "date": "2026-11-30",
           "period_number": 10,
           "subject": "VIVA Practice",
@@ -429,7 +632,7 @@ window.VIBGYOR_STATIC_DATA = {
     "week_end": "2026-12-04",
     "days": [
       {
-        "id": 2,
+        "id": 3,
         "student_id": "CLASS",
         "date": "2026-11-30",
         "display_date": "30/11/2026",
@@ -447,8 +650,8 @@ window.VIBGYOR_STATIC_DATA = {
         "all_homework_completed": false,
         "periods": [
           {
-            "id": 11,
-            "update_id": 2,
+            "id": 21,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 1,
             "subject": "VIVA Practice",
@@ -464,8 +667,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 12,
-            "update_id": 2,
+            "id": 22,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 2,
             "subject": "VIVA Practice",
@@ -481,8 +684,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 13,
-            "update_id": 2,
+            "id": 23,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 3,
             "subject": "VIVA Practice",
@@ -498,8 +701,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 14,
-            "update_id": 2,
+            "id": 24,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 4,
             "subject": "VIVA Practice",
@@ -515,8 +718,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 15,
-            "update_id": 2,
+            "id": 25,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 5,
             "subject": "VIVA Practice",
@@ -532,8 +735,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 16,
-            "update_id": 2,
+            "id": 26,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 6,
             "subject": "VIVA Practice",
@@ -549,8 +752,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 17,
-            "update_id": 2,
+            "id": 27,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 7,
             "subject": "VIVA Practice",
@@ -566,8 +769,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 18,
-            "update_id": 2,
+            "id": 28,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 8,
             "subject": "VIVA Practice",
@@ -583,8 +786,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 19,
-            "update_id": 2,
+            "id": 29,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 9,
             "subject": "VIVA Practice",
@@ -600,8 +803,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 20,
-            "update_id": 2,
+            "id": 30,
+            "update_id": 3,
             "date": "2026-11-30",
             "period_number": 10,
             "subject": "VIVA Practice",
@@ -619,7 +822,7 @@ window.VIBGYOR_STATIC_DATA = {
         ]
       },
       {
-        "id": 1,
+        "id": 2,
         "student_id": "CLASS",
         "date": "2026-12-01",
         "display_date": "01/12/2026",
@@ -637,8 +840,8 @@ window.VIBGYOR_STATIC_DATA = {
         "all_homework_completed": false,
         "periods": [
           {
-            "id": 1,
-            "update_id": 1,
+            "id": 11,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 1,
             "subject": "VIVA Practice",
@@ -654,8 +857,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 2,
-            "update_id": 1,
+            "id": 12,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 2,
             "subject": "VIVA Practice",
@@ -671,8 +874,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 3,
-            "update_id": 1,
+            "id": 13,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 3,
             "subject": "VIVA Practice",
@@ -688,8 +891,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 4,
-            "update_id": 1,
+            "id": 14,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 4,
             "subject": "VIVA Practice",
@@ -705,8 +908,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 5,
-            "update_id": 1,
+            "id": 15,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 5,
             "subject": "VIVA Practice",
@@ -722,8 +925,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 6,
-            "update_id": 1,
+            "id": 16,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 6,
             "subject": "VIVA Practice",
@@ -739,8 +942,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 7,
-            "update_id": 1,
+            "id": 17,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 7,
             "subject": "VIVA Practice",
@@ -756,8 +959,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 8,
-            "update_id": 1,
+            "id": 18,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 8,
             "subject": "VIVA Practice",
@@ -773,8 +976,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 9,
-            "update_id": 1,
+            "id": 19,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 9,
             "subject": "VIVA Practice",
@@ -790,8 +993,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 10,
-            "update_id": 1,
+            "id": 20,
+            "update_id": 2,
             "date": "2026-12-01",
             "period_number": 10,
             "subject": "VIVA Practice",
@@ -843,6 +1046,8 @@ window.VIBGYOR_STATIC_DATA = {
         "source_pdf": "sample.pdf"
       },
       {
+        "id": 1,
+        "student_id": "CLASS",
         "date": "2026-12-04",
         "display_date": "04/12/2026",
         "grade": "Grade - 1F",
@@ -850,18 +1055,226 @@ window.VIBGYOR_STATIC_DATA = {
           "bright",
           "quiet"
         ],
-        "teacher_note": "Sample teacher note for the demo dashboard.",
-        "total_periods": 0,
-        "homework_count": 0,
-        "completed_homework_count": 0,
-        "periods": [],
-        "is_empty": true,
         "words_raw": "bright,quiet",
-        "source_pdf": "sample.pdf"
+        "teacher_note": "Sample teacher note for the demo dashboard.",
+        "source_pdf": "sample.pdf",
+        "total_periods": 10,
+        "homework_count": 3,
+        "completed_homework_count": 0,
+        "all_homework_completed": false,
+        "periods": [
+          {
+            "id": 1,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 1,
+            "subject": "Kannada",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 2,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 2,
+            "subject": "Computers",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 3,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 3,
+            "subject": "English Literature",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 4,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 4,
+            "subject": "Enrichment program",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 5,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 5,
+            "subject": "Hindi",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "Sample skill",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 6,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 6,
+            "subject": "Mathematics",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "9/12/2026",
+            "submission_date_iso": "2026-12-09",
+            "skill_assessed": "Sample skill",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 7,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 7,
+            "subject": "Social Science",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "7/12/2026",
+            "submission_date_iso": "2026-12-07",
+            "skill_assessed": "NIL",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 8,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 8,
+            "subject": "Social Science",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "7/12/2026",
+            "submission_date_iso": "2026-12-07",
+            "skill_assessed": "NIL",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 9,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 9,
+            "subject": "Language Arts",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 10,
+            "update_id": 1,
+            "date": "2026-12-04",
+            "period_number": 10,
+            "subject": "English Literature",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          }
+        ]
       }
     ],
-    "weekly_dictation_words": [],
-    "active_homework_items": []
+    "weekly_dictation_words": [
+      "apple",
+      "river"
+    ],
+    "active_homework_items": [
+      {
+        "period_id": 6,
+        "date": "2026-12-04",
+        "period_number": 6,
+        "subject": "Mathematics",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "9/12/2026",
+        "submission_date_iso": "2026-12-09",
+        "is_completed": false
+      },
+      {
+        "period_id": 7,
+        "date": "2026-12-04",
+        "period_number": 7,
+        "subject": "Social Science",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "7/12/2026",
+        "submission_date_iso": "2026-12-07",
+        "is_completed": false
+      },
+      {
+        "period_id": 8,
+        "date": "2026-12-04",
+        "period_number": 8,
+        "subject": "Social Science",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "7/12/2026",
+        "submission_date_iso": "2026-12-07",
+        "is_completed": false
+      }
+    ]
   },
   "circulars": [
     {
@@ -901,5 +1314,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-12-04T10:04:23+00:00"
+  "synced_at": "2026-12-04T18:05:35+00:00"
 };
