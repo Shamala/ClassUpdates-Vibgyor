@@ -1296,15 +1296,6 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     },
     {
-      "id": 4,
-      "title": "Sample circular",
-      "category": "Academic",
-      "publish_date": "2026-11-13",
-      "file_url": "",
-      "summary": "Sample circular summary for the demo dashboard.",
-      "is_read": false
-    },
-    {
       "id": 3,
       "title": "Sample circular",
       "category": "Academic",
@@ -1314,5 +1305,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-12-04T18:05:35+00:00"
+  "synced_at": "2026-12-06T17:58:12+00:00"
 };
