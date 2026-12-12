@@ -2209,15 +2209,6 @@ window.VIBGYOR_STATIC_DATA = {
   },
   "circulars": [
     {
-      "id": 2,
-      "title": "Sample circular",
-      "category": "Academic",
-      "publish_date": "2026-12-03",
-      "file_url": "",
-      "summary": "Sample circular summary for the demo dashboard.",
-      "is_read": false
-    },
-    {
       "id": 1,
       "title": "Sample circular",
       "category": "Academic",
@@ -2227,7 +2218,7 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     },
     {
-      "id": 3,
+      "id": 2,
       "title": "Sample circular",
       "category": "Academic",
       "publish_date": "2026-11-13",
@@ -2236,5 +2227,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-12-11T10:04:58+00:00"
+  "synced_at": "2026-12-12T02:35:52+00:00"
 };
