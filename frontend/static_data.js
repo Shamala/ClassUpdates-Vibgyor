@@ -79,19 +79,6 @@ window.VIBGYOR_STATIC_DATA = {
       "homework_count": 3,
       "completed_homework_count": 0,
       "has_pending_homework": true
-    },
-    {
-      "date": "2026-12-04",
-      "display_date": "04/12/2026",
-      "grade": "Grade - 1F",
-      "words_of_the_day": [
-        "quiet",
-        "apple"
-      ],
-      "words_raw": "quiet,apple",
-      "homework_count": 3,
-      "completed_homework_count": 0,
-      "has_pending_homework": true
     }
   ],
   "daily": {
@@ -998,196 +985,6 @@ window.VIBGYOR_STATIC_DATA = {
           "date": "2026-12-07",
           "period_number": 10,
           "subject": "Social Science",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        }
-      ]
-    },
-    "2026-12-04": {
-      "id": 7,
-      "student_id": "CLASS",
-      "date": "2026-12-04",
-      "display_date": "04/12/2026",
-      "grade": "Grade - 1F",
-      "words_of_the_day": [
-        "quiet",
-        "apple"
-      ],
-      "words_raw": "quiet,apple",
-      "teacher_note": "Sample teacher note for the demo dashboard.",
-      "source_pdf": "sample.pdf",
-      "total_periods": 10,
-      "homework_count": 3,
-      "completed_homework_count": 0,
-      "all_homework_completed": false,
-      "periods": [
-        {
-          "id": 60,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 1,
-          "subject": "Kannada",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 61,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 2,
-          "subject": "Computers",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 62,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 3,
-          "subject": "English Literature",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 63,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 4,
-          "subject": "Enrichment program",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 64,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 5,
-          "subject": "Hindi",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "NIL",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "Sample skill",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 65,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 6,
-          "subject": "Mathematics",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "Sample class work",
-          "reinforcement": "Sample homework",
-          "submission_date": "9/12/2026",
-          "submission_date_iso": "2026-12-09",
-          "skill_assessed": "Sample skill",
-          "is_homework": true,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 66,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 7,
-          "subject": "Social Science",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "Sample class work",
-          "reinforcement": "Sample homework",
-          "submission_date": "7/12/2026",
-          "submission_date_iso": "2026-12-07",
-          "skill_assessed": "NIL",
-          "is_homework": true,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 67,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 8,
-          "subject": "Social Science",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "Sample class work",
-          "reinforcement": "Sample homework",
-          "submission_date": "7/12/2026",
-          "submission_date_iso": "2026-12-07",
-          "skill_assessed": "NIL",
-          "is_homework": true,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 68,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 9,
-          "subject": "Language Arts",
-          "topic": "Sample topic",
-          "sub_topic": "Sample sub-topic",
-          "cw": "Sample class work",
-          "reinforcement": "NIL",
-          "submission_date": "NIL",
-          "submission_date_iso": null,
-          "skill_assessed": "NIL",
-          "is_homework": false,
-          "is_completed": false,
-          "completed_at": null
-        },
-        {
-          "id": 69,
-          "update_id": 7,
-          "date": "2026-12-04",
-          "period_number": 10,
-          "subject": "English Literature",
           "topic": "Sample topic",
           "sub_topic": "Sample sub-topic",
           "cw": "NIL",
@@ -2209,7 +2006,25 @@ window.VIBGYOR_STATIC_DATA = {
   },
   "circulars": [
     {
+      "id": 2,
+      "title": "Sample circular",
+      "category": "Sports",
+      "publish_date": "2026-12-12",
+      "file_url": "",
+      "summary": "Sample circular summary for the demo dashboard.",
+      "is_read": false
+    },
+    {
       "id": 1,
+      "title": "Sample circular",
+      "category": "Academic",
+      "publish_date": "2026-12-12",
+      "file_url": "",
+      "summary": "Sample circular summary for the demo dashboard.",
+      "is_read": false
+    },
+    {
+      "id": 3,
       "title": "Sample circular",
       "category": "Academic",
       "publish_date": "2026-12-03",
@@ -2218,7 +2033,7 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     },
     {
-      "id": 2,
+      "id": 4,
       "title": "Sample circular",
       "category": "Academic",
       "publish_date": "2026-11-13",
@@ -2227,5 +2042,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-12-12T02:35:52+00:00"
+  "synced_at": "2026-12-13T01:17:03+00:00"
 };
