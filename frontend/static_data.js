@@ -16,8 +16,8 @@ window.VIBGYOR_STATIC_DATA = {
   },
   "dates": [
     {
-      "date": "2026-12-14",
-      "display_date": "14/12/2026",
+      "date": "2026-12-15",
+      "display_date": "15/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "apple",
@@ -29,14 +29,27 @@ window.VIBGYOR_STATIC_DATA = {
       "has_pending_homework": true
     },
     {
-      "date": "2026-12-11",
-      "display_date": "11/12/2026",
+      "date": "2026-12-14",
+      "display_date": "14/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "river",
         "cloud"
       ],
       "words_raw": "river,cloud",
+      "homework_count": 3,
+      "completed_homework_count": 0,
+      "has_pending_homework": true
+    },
+    {
+      "date": "2026-12-11",
+      "display_date": "11/12/2026",
+      "grade": "Grade - 1F",
+      "words_of_the_day": [
+        "cloud",
+        "stone"
+      ],
+      "words_raw": "cloud,stone",
       "homework_count": 0,
       "completed_homework_count": 0,
       "has_pending_homework": false
@@ -44,19 +57,6 @@ window.VIBGYOR_STATIC_DATA = {
     {
       "date": "2026-12-10",
       "display_date": "10/12/2026",
-      "grade": "Grade - 1F",
-      "words_of_the_day": [
-        "cloud",
-        "stone"
-      ],
-      "words_raw": "cloud,stone",
-      "homework_count": 1,
-      "completed_homework_count": 0,
-      "has_pending_homework": true
-    },
-    {
-      "date": "2026-12-09",
-      "display_date": "09/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "stone",
@@ -68,14 +68,27 @@ window.VIBGYOR_STATIC_DATA = {
       "has_pending_homework": true
     },
     {
-      "date": "2026-12-08",
-      "display_date": "08/12/2026",
+      "date": "2026-12-09",
+      "display_date": "09/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "bright",
         "quiet"
       ],
       "words_raw": "bright,quiet",
+      "homework_count": 1,
+      "completed_homework_count": 0,
+      "has_pending_homework": true
+    },
+    {
+      "date": "2026-12-08",
+      "display_date": "08/12/2026",
+      "grade": "Grade - 1F",
+      "words_of_the_day": [
+        "quiet",
+        "apple"
+      ],
+      "words_raw": "quiet,apple",
       "homework_count": 2,
       "completed_homework_count": 0,
       "has_pending_homework": true
@@ -85,21 +98,21 @@ window.VIBGYOR_STATIC_DATA = {
       "display_date": "07/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "quiet",
-        "apple"
+        "apple",
+        "river"
       ],
-      "words_raw": "quiet,apple",
+      "words_raw": "apple,river",
       "homework_count": 3,
       "completed_homework_count": 0,
       "has_pending_homework": true
     }
   ],
   "daily": {
-    "2026-12-14": {
+    "2026-12-15": {
       "id": 1,
       "student_id": "CLASS",
-      "date": "2026-12-14",
-      "display_date": "14/12/2026",
+      "date": "2026-12-15",
+      "display_date": "15/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
         "apple",
@@ -116,6 +129,196 @@ window.VIBGYOR_STATIC_DATA = {
         {
           "id": 1,
           "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 1,
+          "subject": "Language Arts",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 2,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 2,
+          "subject": "Hindi",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "22-Dec-26",
+          "submission_date_iso": null,
+          "skill_assessed": "Sample skill",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 3,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 3,
+          "subject": "Kannada",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 4,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 4,
+          "subject": "English Literature",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 5,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 5,
+          "subject": "Mathematics",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "23/12/2026",
+          "submission_date_iso": "2026-12-23",
+          "skill_assessed": "Sample skill",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 6,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 6,
+          "subject": "Skill Program",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 7,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 7,
+          "subject": "Skill Program",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 8,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 8,
+          "subject": "Computers",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 9,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 9,
+          "subject": "Social Science",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "NIL",
+          "reinforcement": "NIL",
+          "submission_date": "NIL",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": false,
+          "is_completed": false,
+          "completed_at": null
+        },
+        {
+          "id": 10,
+          "update_id": 1,
+          "date": "2026-12-15",
+          "period_number": 10,
+          "subject": "Social Science",
+          "topic": "Sample topic",
+          "sub_topic": "Sample sub-topic",
+          "cw": "Sample class work",
+          "reinforcement": "Sample homework",
+          "submission_date": "21-12-26",
+          "submission_date_iso": null,
+          "skill_assessed": "NIL",
+          "is_homework": true,
+          "is_completed": false,
+          "completed_at": null
+        }
+      ]
+    },
+    "2026-12-14": {
+      "id": 2,
+      "student_id": "CLASS",
+      "date": "2026-12-14",
+      "display_date": "14/12/2026",
+      "grade": "Grade - 1F",
+      "words_of_the_day": [
+        "river",
+        "cloud"
+      ],
+      "words_raw": "river,cloud",
+      "teacher_note": "Sample teacher note for the demo dashboard.",
+      "source_pdf": "sample.pdf",
+      "total_periods": 10,
+      "homework_count": 3,
+      "completed_homework_count": 0,
+      "all_homework_completed": false,
+      "periods": [
+        {
+          "id": 11,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 1,
           "subject": "Language Arts",
@@ -131,8 +334,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 2,
-          "update_id": 1,
+          "id": 12,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 2,
           "subject": "Mathematics",
@@ -148,8 +351,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 3,
-          "update_id": 1,
+          "id": 13,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 3,
           "subject": "SPA",
@@ -165,8 +368,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 4,
-          "update_id": 1,
+          "id": 14,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 4,
           "subject": "SPA",
@@ -182,8 +385,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 5,
-          "update_id": 1,
+          "id": 15,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 5,
           "subject": "Kannada",
@@ -199,8 +402,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 6,
-          "update_id": 1,
+          "id": 16,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 6,
           "subject": "Mathematics",
@@ -216,8 +419,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 7,
-          "update_id": 1,
+          "id": 17,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 7,
           "subject": "Robotics",
@@ -233,8 +436,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 8,
-          "update_id": 1,
+          "id": 18,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 8,
           "subject": "English Literature",
@@ -250,8 +453,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 9,
-          "update_id": 1,
+          "id": 19,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 9,
           "subject": "Social Science",
@@ -267,8 +470,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 10,
-          "update_id": 1,
+          "id": 20,
+          "update_id": 2,
           "date": "2026-12-14",
           "period_number": 10,
           "subject": "Social Science",
@@ -286,16 +489,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-12-11": {
-      "id": 2,
+      "id": 3,
       "student_id": "CLASS",
       "date": "2026-12-11",
       "display_date": "11/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "river",
-        "cloud"
+        "cloud",
+        "stone"
       ],
-      "words_raw": "river,cloud",
+      "words_raw": "cloud,stone",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 10,
@@ -304,8 +507,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 11,
-          "update_id": 2,
+          "id": 21,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 1,
           "subject": "General",
@@ -321,8 +524,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 12,
-          "update_id": 2,
+          "id": 22,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 2,
           "subject": "General",
@@ -338,8 +541,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 13,
-          "update_id": 2,
+          "id": 23,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 3,
           "subject": "General",
@@ -355,8 +558,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 14,
-          "update_id": 2,
+          "id": 24,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 4,
           "subject": "General",
@@ -372,8 +575,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 15,
-          "update_id": 2,
+          "id": 25,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 5,
           "subject": "General",
@@ -389,8 +592,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 16,
-          "update_id": 2,
+          "id": 26,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 6,
           "subject": "General",
@@ -406,8 +609,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 17,
-          "update_id": 2,
+          "id": 27,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 7,
           "subject": "General",
@@ -423,8 +626,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 18,
-          "update_id": 2,
+          "id": 28,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 8,
           "subject": "General",
@@ -440,8 +643,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 19,
-          "update_id": 2,
+          "id": 29,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 9,
           "subject": "General",
@@ -457,8 +660,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 20,
-          "update_id": 2,
+          "id": 30,
+          "update_id": 3,
           "date": "2026-12-11",
           "period_number": 10,
           "subject": "General",
@@ -476,16 +679,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-12-10": {
-      "id": 4,
+      "id": 5,
       "student_id": "CLASS",
       "date": "2026-12-10",
       "display_date": "10/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "cloud",
-        "stone"
+        "stone",
+        "bright"
       ],
-      "words_raw": "cloud,stone",
+      "words_raw": "stone,bright",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 10,
@@ -494,8 +697,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 31,
-          "update_id": 4,
+          "id": 41,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 1,
           "subject": "Assembly",
@@ -511,8 +714,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 32,
-          "update_id": 4,
+          "id": 42,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 2,
           "subject": "Language Arts",
@@ -528,8 +731,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 33,
-          "update_id": 4,
+          "id": 43,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 3,
           "subject": "Language Arts",
@@ -545,8 +748,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 34,
-          "update_id": 4,
+          "id": 44,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 4,
           "subject": "Mathematics",
@@ -562,8 +765,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 35,
-          "update_id": 4,
+          "id": 45,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 5,
           "subject": "SPA",
@@ -579,8 +782,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 36,
-          "update_id": 4,
+          "id": 46,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 6,
           "subject": "SPA",
@@ -596,8 +799,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 37,
-          "update_id": 4,
+          "id": 47,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 7,
           "subject": "Art",
@@ -613,8 +816,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 38,
-          "update_id": 4,
+          "id": 48,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 8,
           "subject": "Art",
@@ -630,8 +833,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 39,
-          "update_id": 4,
+          "id": 49,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 9,
           "subject": "English Literature",
@@ -647,8 +850,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 40,
-          "update_id": 4,
+          "id": 50,
+          "update_id": 5,
           "date": "2026-12-10",
           "period_number": 10,
           "subject": "Social Science",
@@ -666,16 +869,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-12-09": {
-      "id": 5,
+      "id": 6,
       "student_id": "CLASS",
       "date": "2026-12-09",
       "display_date": "09/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "stone",
-        "bright"
+        "bright",
+        "quiet"
       ],
-      "words_raw": "stone,bright",
+      "words_raw": "bright,quiet",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 9,
@@ -684,8 +887,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 41,
-          "update_id": 5,
+          "id": 51,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 1,
           "subject": "Language Arts",
@@ -701,8 +904,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 42,
-          "update_id": 5,
+          "id": 52,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 2,
           "subject": "Library",
@@ -718,8 +921,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 43,
-          "update_id": 5,
+          "id": 53,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 3,
           "subject": "SPA",
@@ -735,8 +938,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 44,
-          "update_id": 5,
+          "id": 54,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 4,
           "subject": "SPA",
@@ -752,8 +955,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 45,
-          "update_id": 5,
+          "id": 55,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 5,
           "subject": "Social Science",
@@ -769,8 +972,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 46,
-          "update_id": 5,
+          "id": 56,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 6,
           "subject": "Kannada",
@@ -786,8 +989,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 48,
-          "update_id": 5,
+          "id": 58,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 7,
           "subject": "English Literature",
@@ -803,8 +1006,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 49,
-          "update_id": 5,
+          "id": 59,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 9,
           "subject": "Mathematics",
@@ -820,8 +1023,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 50,
-          "update_id": 5,
+          "id": 60,
+          "update_id": 6,
           "date": "2026-12-09",
           "period_number": 10,
           "subject": "Language Arts",
@@ -839,16 +1042,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-12-08": {
-      "id": 6,
+      "id": 7,
       "student_id": "CLASS",
       "date": "2026-12-08",
       "display_date": "08/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "bright",
-        "quiet"
+        "quiet",
+        "apple"
       ],
-      "words_raw": "bright,quiet",
+      "words_raw": "quiet,apple",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 9,
@@ -857,8 +1060,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 51,
-          "update_id": 6,
+          "id": 61,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 1,
           "subject": "Hindi",
@@ -874,8 +1077,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 52,
-          "update_id": 6,
+          "id": 62,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 3,
           "subject": "Kannada",
@@ -891,8 +1094,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 53,
-          "update_id": 6,
+          "id": 63,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 4,
           "subject": "English Literature",
@@ -908,8 +1111,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 54,
-          "update_id": 6,
+          "id": 64,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 5,
           "subject": "Mathematics",
@@ -925,8 +1128,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 55,
-          "update_id": 6,
+          "id": 65,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 6,
           "subject": "Skill Program",
@@ -942,8 +1145,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 56,
-          "update_id": 6,
+          "id": 66,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 7,
           "subject": "Skill Program",
@@ -959,8 +1162,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 57,
-          "update_id": 6,
+          "id": 67,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 8,
           "subject": "Computers",
@@ -976,8 +1179,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 58,
-          "update_id": 6,
+          "id": 68,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 9,
           "subject": "Social Science",
@@ -993,8 +1196,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 59,
-          "update_id": 6,
+          "id": 69,
+          "update_id": 7,
           "date": "2026-12-08",
           "period_number": 10,
           "subject": "Social Science",
@@ -1012,16 +1215,16 @@ window.VIBGYOR_STATIC_DATA = {
       ]
     },
     "2026-12-07": {
-      "id": 7,
+      "id": 8,
       "student_id": "CLASS",
       "date": "2026-12-07",
       "display_date": "07/12/2026",
       "grade": "Grade - 1F",
       "words_of_the_day": [
-        "quiet",
-        "apple"
+        "apple",
+        "river"
       ],
-      "words_raw": "quiet,apple",
+      "words_raw": "apple,river",
       "teacher_note": "Sample teacher note for the demo dashboard.",
       "source_pdf": "sample.pdf",
       "total_periods": 10,
@@ -1030,8 +1233,8 @@ window.VIBGYOR_STATIC_DATA = {
       "all_homework_completed": false,
       "periods": [
         {
-          "id": 60,
-          "update_id": 7,
+          "id": 70,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 1,
           "subject": "Language Arts",
@@ -1047,8 +1250,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 61,
-          "update_id": 7,
+          "id": 71,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 2,
           "subject": "Mathematics",
@@ -1064,8 +1267,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 62,
-          "update_id": 7,
+          "id": 72,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 3,
           "subject": "SPA",
@@ -1081,8 +1284,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 63,
-          "update_id": 7,
+          "id": 73,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 4,
           "subject": "SPA",
@@ -1098,8 +1301,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 64,
-          "update_id": 7,
+          "id": 74,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 5,
           "subject": "Kannada",
@@ -1115,8 +1318,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 65,
-          "update_id": 7,
+          "id": 75,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 6,
           "subject": "Mathematics",
@@ -1132,8 +1335,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 66,
-          "update_id": 7,
+          "id": 76,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 7,
           "subject": "Robotics",
@@ -1149,8 +1352,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 67,
-          "update_id": 7,
+          "id": 77,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 8,
           "subject": "English Literature",
@@ -1166,8 +1369,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 68,
-          "update_id": 7,
+          "id": 78,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 9,
           "subject": "Social Science",
@@ -1183,8 +1386,8 @@ window.VIBGYOR_STATIC_DATA = {
           "completed_at": null
         },
         {
-          "id": 69,
-          "update_id": 7,
+          "id": 79,
+          "update_id": 8,
           "date": "2026-12-07",
           "period_number": 10,
           "subject": "Social Science",
@@ -1207,7 +1410,7 @@ window.VIBGYOR_STATIC_DATA = {
     "week_end": "2026-12-18",
     "days": [
       {
-        "id": 1,
+        "id": 2,
         "student_id": "CLASS",
         "date": "2026-12-14",
         "display_date": "14/12/2026",
@@ -1225,8 +1428,8 @@ window.VIBGYOR_STATIC_DATA = {
         "all_homework_completed": false,
         "periods": [
           {
-            "id": 1,
-            "update_id": 1,
+            "id": 11,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 1,
             "subject": "Language Arts",
@@ -1242,8 +1445,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 2,
-            "update_id": 1,
+            "id": 12,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 2,
             "subject": "Mathematics",
@@ -1259,8 +1462,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 3,
-            "update_id": 1,
+            "id": 13,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 3,
             "subject": "SPA",
@@ -1276,8 +1479,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 4,
-            "update_id": 1,
+            "id": 14,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 4,
             "subject": "SPA",
@@ -1293,8 +1496,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 5,
-            "update_id": 1,
+            "id": 15,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 5,
             "subject": "Kannada",
@@ -1310,8 +1513,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 6,
-            "update_id": 1,
+            "id": 16,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 6,
             "subject": "Mathematics",
@@ -1327,8 +1530,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 7,
-            "update_id": 1,
+            "id": 17,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 7,
             "subject": "Robotics",
@@ -1344,8 +1547,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 8,
-            "update_id": 1,
+            "id": 18,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 8,
             "subject": "English Literature",
@@ -1361,8 +1564,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 9,
-            "update_id": 1,
+            "id": 19,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 9,
             "subject": "Social Science",
@@ -1378,8 +1581,8 @@ window.VIBGYOR_STATIC_DATA = {
             "completed_at": null
           },
           {
-            "id": 10,
-            "update_id": 1,
+            "id": 20,
+            "update_id": 2,
             "date": "2026-12-14",
             "period_number": 10,
             "subject": "Social Science",
@@ -1397,6 +1600,8 @@ window.VIBGYOR_STATIC_DATA = {
         ]
       },
       {
+        "id": 1,
+        "student_id": "CLASS",
         "date": "2026-12-15",
         "display_date": "15/12/2026",
         "grade": "Grade - 1F",
@@ -1404,14 +1609,185 @@ window.VIBGYOR_STATIC_DATA = {
           "river",
           "cloud"
         ],
-        "teacher_note": "Sample teacher note for the demo dashboard.",
-        "total_periods": 0,
-        "homework_count": 0,
-        "completed_homework_count": 0,
-        "periods": [],
-        "is_empty": true,
         "words_raw": "river,cloud",
-        "source_pdf": "sample.pdf"
+        "teacher_note": "Sample teacher note for the demo dashboard.",
+        "source_pdf": "sample.pdf",
+        "total_periods": 10,
+        "homework_count": 3,
+        "completed_homework_count": 0,
+        "all_homework_completed": false,
+        "periods": [
+          {
+            "id": 1,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 1,
+            "subject": "Language Arts",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 2,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 2,
+            "subject": "Hindi",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "22-Dec-26",
+            "submission_date_iso": null,
+            "skill_assessed": "Sample skill",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 3,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 3,
+            "subject": "Kannada",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 4,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 4,
+            "subject": "English Literature",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 5,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 5,
+            "subject": "Mathematics",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "23/12/2026",
+            "submission_date_iso": "2026-12-23",
+            "skill_assessed": "Sample skill",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 6,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 6,
+            "subject": "Skill Program",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 7,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 7,
+            "subject": "Skill Program",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 8,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 8,
+            "subject": "Computers",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 9,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 9,
+            "subject": "Social Science",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "NIL",
+            "reinforcement": "NIL",
+            "submission_date": "NIL",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": false,
+            "is_completed": false,
+            "completed_at": null
+          },
+          {
+            "id": 10,
+            "update_id": 1,
+            "date": "2026-12-15",
+            "period_number": 10,
+            "subject": "Social Science",
+            "topic": "Sample topic",
+            "sub_topic": "Sample sub-topic",
+            "cw": "Sample class work",
+            "reinforcement": "Sample homework",
+            "submission_date": "21-12-26",
+            "submission_date_iso": null,
+            "skill_assessed": "NIL",
+            "is_homework": true,
+            "is_completed": false,
+            "completed_at": null
+          }
+        ]
       },
       {
         "date": "2026-12-16",
@@ -1467,11 +1843,13 @@ window.VIBGYOR_STATIC_DATA = {
     ],
     "weekly_dictation_words": [
       "apple",
-      "river"
+      "river",
+      "cloud",
+      "stone"
     ],
     "active_homework_items": [
       {
-        "period_id": 2,
+        "period_id": 12,
         "date": "2026-12-14",
         "period_number": 2,
         "subject": "Mathematics",
@@ -1482,7 +1860,7 @@ window.VIBGYOR_STATIC_DATA = {
         "is_completed": false
       },
       {
-        "period_id": 5,
+        "period_id": 15,
         "date": "2026-12-14",
         "period_number": 5,
         "subject": "Kannada",
@@ -1493,7 +1871,7 @@ window.VIBGYOR_STATIC_DATA = {
         "is_completed": false
       },
       {
-        "period_id": 6,
+        "period_id": 16,
         "date": "2026-12-14",
         "period_number": 6,
         "subject": "Mathematics",
@@ -1501,6 +1879,39 @@ window.VIBGYOR_STATIC_DATA = {
         "reinforcement": "Sample homework",
         "submission_date": "16/12/2026",
         "submission_date_iso": "2026-12-16",
+        "is_completed": false
+      },
+      {
+        "period_id": 2,
+        "date": "2026-12-15",
+        "period_number": 2,
+        "subject": "Hindi",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "22-Dec-26",
+        "submission_date_iso": null,
+        "is_completed": false
+      },
+      {
+        "period_id": 5,
+        "date": "2026-12-15",
+        "period_number": 5,
+        "subject": "Mathematics",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "23/12/2026",
+        "submission_date_iso": "2026-12-23",
+        "is_completed": false
+      },
+      {
+        "period_id": 10,
+        "date": "2026-12-15",
+        "period_number": 10,
+        "subject": "Social Science",
+        "topic": "Sample topic",
+        "reinforcement": "Sample homework",
+        "submission_date": "21-12-26",
+        "submission_date_iso": null,
         "is_completed": false
       }
     ]
@@ -1543,5 +1954,5 @@ window.VIBGYOR_STATIC_DATA = {
       "is_read": false
     }
   ],
-  "synced_at": "2026-12-14T10:05:45+00:00"
+  "synced_at": "2026-12-15T10:06:14+00:00"
 };
